@@ -1,23 +1,30 @@
-# Housing Price Predictor - Comparative Study
+# 🏠 California House Price Prediction
 
-A supervised machine learning workflow using Python and Scikit-Learn to compare regression models on the California Housing dataset.
+Predicting California house prices using Machine Learning. Compared 4 models and **Random Forest** performed best with **80% accuracy**.
 
-## What I Did
-- Loaded and prepared the California Housing dataset
-- Split the data into 80% training and 20% testing sets (`random_state=42`)
-- Trained and compared 4 regression models: Linear Regression, Ridge, Random Forest, and Gradient Boosting
-- Evaluated models using Mean Squared Error (MSE) and Root Mean Squared Error (RMSE)
+### 📊 Model Comparison
 
-## Results
+| Model | MSE | RMSE | R² Score |
+| :--- | :--- | :--- | :--- |
+| **Random Forest** | **0.2554** | **0.5054** | **0.80** |
+| Gradient Boosting | 0.2940 | 0.5422 | 0.77 |
+| Ridge Regression | 0.5558 | 0.7455 | 0.57 |
+| Linear Regression | 0.5559 | 0.7456 | 0.57 |
 
-| Model | MSE | RMSE |
-| :--- | :--- | :--- |
-| Linear Regression | 0.5559 | 0.7456 |
-| Ridge | 0.5558 | 0.7455 |
-| Random Forest | 0.2554 | 0.5054 |
-| Gradient Boosting | 0.2940 | 0.5422 |
+### 🧠 Methodology - 5 Stages
 
-**Best Model:** Random Forest — reduced MSE from ~0.5559 down to 0.2554 on the test set.
+**Stage 1: EDA -** Data ko samjha, Correlation Heatmap banaya. Pata chala `MedInc (Income)` ka price se sab se zyada relation hai (0.69).
 
-## Tools
-Python, NumPy, Pandas, Scikit-Learn
+**Stage 2: Preprocessing -** Data ko 80% Train / 20% Test me split kiya.
+
+**Stage 3: Modeling -** 4 Models train kiye: Linear, Ridge, Random Forest, Gradient Boosting.
+
+**Stage 4: Evaluation -** MSE, RMSE, R² se check kiya + Actual vs Predicted Graph + Feature Importance Graph banaya.
+
+**Stage 5: Conclusion -** Best Model: Random Forest. Sample Prediction me Actual $47,700 vs Predicted $50,950 - sirf $3,250 ka farq.
+
+### 🔑 Key Insight
+**Median Income (MedInc) is the most important factor** for house price, followed by AveOccup & Location (Latitude/Longitude).
+
+### 🛠️ Tech Stack
+Python | Pandas | Scikit-Learn | Matplotlib | Seaborn | Google Colab
