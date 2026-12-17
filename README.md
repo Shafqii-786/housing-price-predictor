@@ -2,7 +2,7 @@
 
 Predicting California house prices using Machine Learning. Compared 4 models and **Random Forest** performed best with **80% accuracy**.
 
-### 📊 Model Comparison
+### Model Comparison
 
 | Model | MSE | RMSE | R² Score |
 | :--- | :--- | :--- | :--- |
@@ -11,7 +11,7 @@ Predicting California house prices using Machine Learning. Compared 4 models and
 | Ridge Regression | 0.5558 | 0.7455 | 0.57 |
 | Linear Regression | 0.5559 | 0.7456 | 0.57 |
 
-### 🧠 Methodology - 5 Stages
+### Methodology - 5 Stages
 
 **Stage 1: EDA -** Data ko samjha, Correlation Heatmap banaya. Pata chala `MedInc (Income)` ka price se sab se zyada relation hai (0.69).
 
@@ -23,8 +23,8 @@ Predicting California house prices using Machine Learning. Compared 4 models and
 
 **Stage 5: Conclusion -** Best Model: Random Forest. Sample Prediction me Actual $47,700 vs Predicted $50,950 - sirf $3,250 ka farq.
 
-### 🔑 Key Insight
+### Key Insight
 **Median Income (MedInc) is the most important factor** for house price, followed by AveOccup & Location (Latitude/Longitude).
 
-### 🛠️ Tech Stack
+### Tech Stack
 Python | Pandas | Scikit-Learn | Matplotlib | Seaborn | Google Colab
