@@ -1,6 +1,6 @@
 # 🏠 California House Price Prediction
 
-Predicting California house prices using Machine Learning. Random Forest performed best with R2 Score: 0.84
+Predicting California house prices using Machine Learning. Random Forest performed best with R2 Score: 0.80
 ### Model Comparison
 
 | Model | MSE | RMSE | R² Score |
