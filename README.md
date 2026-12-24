@@ -1,7 +1,8 @@
 # 🏠 California House Price Prediction
 
 Predicting California house prices using Machine Learning. Random Forest performed best with R2 Score: 0.80
-### Model Comparison
+
+## Model Comparison
 
 | Model | MSE | RMSE | R² Score |
 | :--- | :--- | :--- | :--- |
@@ -10,20 +11,39 @@ Predicting California house prices using Machine Learning. Random Forest perform
 | Ridge Regression | 0.5558 | 0.7455 | 0.57 |
 | Linear Regression | 0.5559 | 0.7456 | 0.57 |
 
-### Methodology - 5 Stages
+## Methodology - 5 Stages
 
-**Stage 1: EDA -** Data ko samjha, Correlation Heatmap banaya. Pata chala `MedInc (Income)` ka price se sab se zyada relation hai (0.69).
+**Stage 1: EDA -** Explored the data and created a Correlation Heatmap. Median Income (`MedInc`) showed the strongest correlation with house price (0.69).
 
-**Stage 2: Preprocessing -** Data ko 80% Train / 20% Test me split kiya.
+**Stage 2: Preprocessing -** Split the data into 80% Train / 20% Test.
 
-**Stage 3: Modeling -** 4 Models train kiye: Linear, Ridge, Random Forest, Gradient Boosting.
+**Stage 3: Modeling -** Trained 4 models: Linear Regression, Ridge Regression, Random Forest, and Gradient Boosting.
 
-**Stage 4: Evaluation -** MSE, RMSE, R² se check kiya + Actual vs Predicted Graph + Feature Importance Graph banaya.
+**Stage 4: Evaluation -** Evaluated using MSE, RMSE, and R² Score, with Actual vs Predicted plot and Feature Importance analysis.
 
-**Stage 5: Conclusion -** Best Model: Random Forest. Sample Prediction me Actual $47,700 vs Predicted $50,950 - sirf $3,250 ka farq.
+**Stage 5: Conclusion -** Best Model: Random Forest. Sample Prediction: Actual $47,700 vs Predicted $50,950.
 
-### Key Insight
-**Median Income (MedInc) is the most important factor** for house price, followed by AveOccup & Location (Latitude/Longitude).
+## Feature Importance
 
-### Tech Stack
+| Feature | Importance |
+| :--- | :--- |
+| MedInc | 0.525 |
+| AveOccup | 0.138 |
+| Latitude | 0.089 |
+| Longitude | 0.082 |
+| HouseAge | 0.058 |
+| AveRooms | 0.054 |
+| Population | 0.028 |
+| AveBedrms | 0.026 |
+
+## Key Insight
+
+**Median Income (MedInc) is the most important factor** for house price, followed by AveOccup and Location (Latitude/Longitude). Feature Importance makes the model explainable, not just accurate.
+
+## How to Run
+
+Open `House_Prediction.ipynb` in Google Colab and click **Runtime > Run all**.
+
+## Tech Stack
+
 Python | Pandas | Scikit-Learn | Matplotlib | Seaborn | Google Colab
